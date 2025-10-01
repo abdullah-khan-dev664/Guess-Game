@@ -1,0 +1,14 @@
+body {
+    background: #ff6f61;
+    color: white;
+}
+
+#guess-game {
+    text-align: center;
+}
+
+#guess-game:hover {
+    color: black;
+    cursor: pointer;
+    transition: color 0.3s;
+}
